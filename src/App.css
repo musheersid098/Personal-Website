@@ -1,0 +1,253 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+#banner {
+  background-color: #08c3fc;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 40px 20px;
+  border-radius: 0;
+  text-align: center;
+}
+
+#about-me{
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: left;
+  margin-left: 0;
+  max-width: none;
+}
+
+.about-content{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+  flex-wrap: nowrap;
+  max-width: 800px;
+  margin: 10px auto 30px;
+  text-align: center;
+}
+
+#about-me{
+  text-align: center;
+  padding: 2rem;
+}
+
+.about-photo{
+  width: 250px;
+  height: 300px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.about-paragraph{
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 0 1rem;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.highlight {
+  background-color: #3399ff;
+  color: white;
+  border-radius: 4px;
+  padding: 0 4px;
+}
+
+#typewriter {
+  font-size: 36px;
+  font-weight: 600;
+  font-family: 'Trebuchet MS', sans-serif;
+  white-space: pre;
+}
+
+.skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-start;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+
+.skill-box {
+  color: rgb(12, 1, 1);
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  flex: 1 1 120px;
+  overflow: hidden;
+  background-color: #eee;
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  background-position: left center;
+  animation: fill-bar 2s ease-out forwards;
+
+}
+
+keyframes fill-bar {
+  from {
+    background-size: 0% 100%;
+  }
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+
+.skill-box.html {
+  background-image: linear-gradient(to right, #29e752 100%, #eee 100%);
+  animation: fill-bar-html 2s ease-in-out infinite alternate;
+}
+
+@keyframes fill-bar-html {
+  from { background-size: 0% 100%; }
+  to { background-size: 50% 100%; }
+}
+
+.skill-box.c {
+  background-image: linear-gradient(to right, #dcea20 100%, #eee 100%);
+  animation: fill-bar-c 2s ease-in-out infinite alternate;
+}
+
+@keyframes fill-bar-c {
+  from { background-size: 0% 100%; }
+  to { background-size: 65% 100%; }
+}
+
+.skill-box.javascript {
+  background-image: linear-gradient(to right, #f1ab29 100%, #eee 100%);
+  animation: fill-bar-javascript 2s ease-in-out infinite alternate;
+}
+
+@keyframes fill-bar-javascript {
+  from { background-size: 0% 100%; }
+  to { background-size: 70% 100%; }
+}
+
+.skill-box.java {
+  background-image: linear-gradient(to right, #e24e29 100%, #eee 100%);
+  animation: fill-bar-java 2s ease-in-out infinite alternate;
+}
+
+@keyframes fill-bar-java {
+  from { background-size: 0% 100%; }
+  to { background-size: 95% 100%; }
+}
+
+.skill-box.python {
+  background-image: linear-gradient(to right, #2992e2 100%, #eee 100%);
+  animation: fill-bar-python 2s ease-in-out infinite alternate;
+}
+
+@keyframes fill-bar-python {
+  from { background-size: 0% 100%; }
+  to { background-size: 80% 100%; }
+}
+
+.learn-more{
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 600px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  margin-top: 20px;
+  margin: 0 auto;
+}
+
+.card{
+  background-color: #08c3fc;
+  color: white;
+  width: 650px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  border-radius: 10px;
+  text-decoration: none;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 1;
+}
+
+.card::before{
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(8,195,252,0,5);
+  z-index: 1;
+}
+
+.card span, .card {
+  z-index: 2;
+}
+
+.card.projects {
+  background-image: url('/Java Programming Language.jpeg');
+  background-size: cover;
+  background-position: center;
+}
+
+.card.course-reviews {
+  background-image: url('/courses.jpeg');
+  background-size: cover;
+  background-position: center;
+}
+
+
+.card.travel {
+  background-image: url('/airplane.jpeg');
+  background-size: cover;
+  background-position: center;
+}
+
+.card.resume {
+  background-image: url('/resume (1).jpeg');
+  background-size: cover;
+  background-position: center;
+}
+
+
+.card img {
+  width: 60px;               
+  height: 60px;
+  object-fit: contain;
+}
+
+.card:hover{
+  transform: scale(1.05);
+  background-color: #007bbd;
+}
+
