@@ -41,7 +41,8 @@ export function AboutPanel() {
                   src="/images/musheer-id.jpg"
                   alt="Portrait of Musheer Siddiqui"
                   fill
-                  sizes="(max-width: 700px) 32vw, 260px"
+                  width = {800}
+                  height={1000}
                   className="developer-id-large__portrait-image"
                   priority
                 />
