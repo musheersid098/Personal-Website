@@ -31,7 +31,7 @@ export function CoursesPanel() {
     <section className="focus-panel courses-panel" aria-labelledby="courses-title">
       <div className="focus-copy focus-copy--light">
         <p className="eyebrow">Course card holder</p>
-        <h1 id="courses-title">Course reviews from someone who lived them..</h1>
+        <h1 id="courses-title">Course reviews from someone who lived them.</h1>
         <p>Tap a business card from a semester group to view its review.</p>
       </div>
 
