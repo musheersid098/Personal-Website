@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect x="25" y="25" width="70" height="70" rx="10" fill="#7B61A8"/>
+  <g stroke="#7B61A8" stroke-width="6">
+    <path d="M12 38h13M12 60h13M12 82h13M95 38h13M95 60h13M95 82h13M38 12v13M60 12v13M82 12v13M38 95v13M60 95v13M82 95v13"/>
+  </g>
+  <text x="60" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="white">VHDL</text>
+</svg>
